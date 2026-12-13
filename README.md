@@ -1,3 +1,5 @@
+![AI-ASSISTANT-GITHUB-COPILOT — project banner](assets/banner.svg)
+
 # 🤖 AI-ASSISTANT-GITHUB-COPILOT
 
 ![Copilot](https://img.shields.io/badge/Copilot-GitHub-1D76DB?style=for-the-badge&logo=github)
